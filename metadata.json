@@ -1,0 +1,6 @@
+{
+  "name": "Doctors' Chamber Primary Health Care Services",
+  "description": "Primary healthcare centre in Survey Park, Santoshpur, Kolkata offering multi-doctor consultation enquiries, laboratory services, paramedical services, and medicine-related service information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
